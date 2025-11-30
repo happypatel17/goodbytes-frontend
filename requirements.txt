@@ -1,0 +1,7 @@
+GoodBytes Project Requirements
+Node.js 18.x LTS or newer
+npm 9 or newer (bundled with Node.js)
+Expo CLI available via npx (no global install required)
+Expo Go app on a physical device for QR-based testing
+Android Studio with Android emulator (optional, for Android simulator testing)
+Xcode with iOS Simulator (optional, requires macOS for iOS testing)
